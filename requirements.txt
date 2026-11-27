@@ -1,0 +1,15 @@
+# NLP & Machine Learning Course Project: SMS Spam Classification
+# Python 3.10+ / 3.11 / 3.12 compatible
+
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+nltk>=3.8.1
+matplotlib>=3.7.0
+seaborn>=0.12.0
+wordcloud>=1.9.0
+ipykernel>=6.25.0
+
+# Optional Bonus Libraries (used with try/except fallbacks)
+transformers>=4.35.0
+gensim>=4.3.0
